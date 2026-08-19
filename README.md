@@ -3,7 +3,6 @@
 A Django web application that allows users to download YouTube videos easily. This application provides a clean, user-friendly interface for downloading videos from YouTube.
 
 ## Features
-
 - Simple and intuitive user interface
 - Downloads YouTube videos in the best available quality
 - Handles special characters in video titles
@@ -11,7 +10,6 @@ A Django web application that allows users to download YouTube videos easily. Th
 - Responsive design that works on all devices
 
 ## Technologies Used
-
 - Django 5.2
 - yt-dlp (for YouTube video downloading)
 - HTML/CSS for the frontend
